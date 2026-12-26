@@ -15,6 +15,12 @@ exec_always --no-startup-id picom
 exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock -i ~/.config/i3/lock_screen.png --nofork
 exec --no-startup-id nm-applet
 
+# swap caps lock and escape
+exec_always --no-startup-id xmodmap -e "clear lock"
+exec_always --no-startup-id xmodmap -e "keycode 9 = Caps_Lock NoSymbol Caps_Lock"
+exec_always --no-startup-id xmodmap -e "keycode 66 = Escape NoSymbol Escape"
+
+exec_always --no-startup-id xmodmap -e "keycode 62 = BackSpace"
 
 font pango:monospace 8
 

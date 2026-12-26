@@ -6,3 +6,5 @@ if status is-interactive
 	source ~/.config/fish/abbr.fish
 	zoxide init fish | source
 end
+
+source ~/Downloads/vulkan/1.4.350.1/setup-env.fish
